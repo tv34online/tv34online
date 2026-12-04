@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T07:56:25+00:00",
+  "generated_at": "2026-12-04T20:52:00+00:00",
   "status": "completed_with_warnings",
   "errors": [],
   "warnings": [],
@@ -8,10 +8,10 @@
     "loaded": true,
     "error": null,
     "candidates": {
-      "total": 2727,
+      "total": 2498,
       "eligible": 515,
       "rejected_forbidden": 110,
-      "rejected_provider": 2099,
+      "rejected_provider": 1870,
       "rejected_paid": 0,
       "rejected_scheme": 3
     }
@@ -63,38 +63,6 @@
       "failure": "no_matching_candidates"
     },
     {
-      "index": 30,
-      "name": "Шансон ТВ",
-      "group": "Музыкальные",
-      "status": "replaced",
-      "need_reason": "dead",
-      "original_url": "https://hls-shansontv.cdnvideo.ru/shansontv/shansontv.sdp/playlist.m3u8",
-      "source_check": {
-        "state": "fail",
-        "reason": "auth_required_or_denied_http_403"
-      },
-      "reason": "dead",
-      "candidates": [
-        {
-          "url": "https://flussonic.mkpnet.ru/tv-181e3f7698288892/video.m3u8",
-          "name": "Шансон ТВ",
-          "provider": "Оргтехсервис",
-          "match": "exact",
-          "check": {
-            "state": "ok",
-            "reason": "hls",
-            "detail": {
-              "segments": 4
-            }
-          },
-          "free_status": "assumed_free_by_allowed_provider_not_independently_verified"
-        }
-      ],
-      "failure": null,
-      "new_url": "https://flussonic.mkpnet.ru/tv-181e3f7698288892/video.m3u8",
-      "new_provider": "Оргтехсервис"
-    },
-    {
       "index": 31,
       "name": "Дикая Охота",
       "group": "Познавательные",
@@ -138,7 +106,7 @@
       "reason": "forbidden_source",
       "candidates": [
         {
-          "url": "https://bl.rutube.ru/livestream/***/index.m3u8?s=-TDytqrqiuEf1qlt_I3U6Q&e=2096328343&scheme=https",
+          "url": "https://bl.rutube.ru/livestream/***/index.m3u8?s=ImfId98oxIYG2ry4WZ_PkA&e=2096414140&scheme=https",
           "name": "Охотник и рыболов",
           "provider": "RUTUBE (VPN)",
           "match": "exact",
@@ -153,7 +121,7 @@
         }
       ],
       "failure": null,
-      "new_url": "https://bl.rutube.ru/livestream/***/index.m3u8?s=-TDytqrqiuEf1qlt_I3U6Q&e=2096328343&scheme=https",
+      "new_url": "https://bl.rutube.ru/livestream/***/index.m3u8?s=ImfId98oxIYG2ry4WZ_PkA&e=2096414140&scheme=https",
       "new_provider": "RUTUBE (VPN)"
     },
     {
@@ -170,7 +138,7 @@
       "reason": "dead",
       "candidates": [
         {
-          "url": "https://bl.rutube.ru/livestream/***/index.m3u8?s=HfBUUU0NI7px-wFEX7TK2A&e=2096328345&scheme=https",
+          "url": "https://bl.rutube.ru/livestream/***/index.m3u8?s=k4stO-oO-OGFznRBOA5t_g&e=2096414143&scheme=https",
           "name": "Загородный International",
           "provider": "RUTUBE (VPN)",
           "match": "exact",
@@ -185,7 +153,7 @@
         }
       ],
       "failure": null,
-      "new_url": "https://bl.rutube.ru/livestream/***/index.m3u8?s=HfBUUU0NI7px-wFEX7TK2A&e=2096328345&scheme=https",
+      "new_url": "https://bl.rutube.ru/livestream/***/index.m3u8?s=k4stO-oO-OGFznRBOA5t_g&e=2096414143&scheme=https",
       "new_provider": "RUTUBE (VPN)"
     },
     {
@@ -883,13 +851,13 @@
   "summary": {
     "total_channels": 115,
     "checked_channels": 115,
-    "working_streams": 70,
-    "broken_streams": 31,
-    "needing_replacement": 45,
-    "replacements_succeeded": 11,
+    "working_streams": 71,
+    "broken_streams": 30,
+    "needing_replacement": 44,
+    "replacements_succeeded": 10,
     "replacements_failed": 34,
     "replacements_skipped_protected": 0,
     "unchecked_or_undetermined": 0,
-    "duration_seconds": 38.9
+    "duration_seconds": 38.4
   }
 }
