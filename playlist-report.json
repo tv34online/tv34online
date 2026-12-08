@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T08:13:32+00:00",
+  "generated_at": "2026-12-08T02:00:13+00:00",
   "status": "completed_with_warnings",
   "errors": [],
   "warnings": [],
@@ -8,10 +8,10 @@
     "loaded": true,
     "error": null,
     "candidates": {
-      "total": 2496,
+      "total": 2576,
       "eligible": 515,
       "rejected_forbidden": 110,
-      "rejected_provider": 1868,
+      "rejected_provider": 1948,
       "rejected_paid": 0,
       "rejected_scheme": 3
     }
@@ -138,7 +138,7 @@
       "reason": "forbidden_source",
       "candidates": [
         {
-          "url": "https://bl.rutube.ru/livestream/***/index.m3u8?s=NqC4THeETbYFl9AAUw5uvQ&e=2096587504&scheme=https",
+          "url": "https://bl.rutube.ru/livestream/***/index.m3u8?s=JS_yl3wmgzJKaTBceJvWOQ&e=2096673972&scheme=https",
           "name": "Охотник и рыболов",
           "provider": "RUTUBE (VPN)",
           "match": "exact",
@@ -153,7 +153,7 @@
         }
       ],
       "failure": null,
-      "new_url": "https://bl.rutube.ru/livestream/***/index.m3u8?s=NqC4THeETbYFl9AAUw5uvQ&e=2096587504&scheme=https",
+      "new_url": "https://bl.rutube.ru/livestream/***/index.m3u8?s=JS_yl3wmgzJKaTBceJvWOQ&e=2096673972&scheme=https",
       "new_provider": "RUTUBE (VPN)"
     },
     {
@@ -170,7 +170,7 @@
       "reason": "dead",
       "candidates": [
         {
-          "url": "https://bl.rutube.ru/livestream/***/index.m3u8?s=JD_sTIunuT-U4c-UiJLNJg&e=2096587506&scheme=https",
+          "url": "https://bl.rutube.ru/livestream/***/index.m3u8?s=jeOH3UuusBZxd_6UsTGIRQ&e=2096673982&scheme=https",
           "name": "Загородный International",
           "provider": "RUTUBE (VPN)",
           "match": "exact",
@@ -185,7 +185,7 @@
         }
       ],
       "failure": null,
-      "new_url": "https://bl.rutube.ru/livestream/***/index.m3u8?s=JD_sTIunuT-U4c-UiJLNJg&e=2096587506&scheme=https",
+      "new_url": "https://bl.rutube.ru/livestream/***/index.m3u8?s=jeOH3UuusBZxd_6UsTGIRQ&e=2096673982&scheme=https",
       "new_provider": "RUTUBE (VPN)"
     },
     {
@@ -730,6 +730,33 @@
       "failure": "no_matching_candidates"
     },
     {
+      "index": 95,
+      "name": "Cartoon Network",
+      "group": "Детские",
+      "status": "kept_unreplaced",
+      "need_reason": "dead",
+      "original_url": "https://bl.rutube.ru/livestream/***/index.m3u8?s=BHK7OEOTbxOq-0BnENcIlQ&e=2091787924&scheme=https",
+      "source_check": {
+        "state": "fail",
+        "reason": "http_404"
+      },
+      "reason": "dead",
+      "candidates": [
+        {
+          "url": "https://bl.rutube.ru/livestream/***/index.m3u8?s=BpTxhO7mkOo7R70PfBHyLA&e=2096674084&scheme=https",
+          "name": "Cartoon Network",
+          "provider": "RUTUBE (VPN)",
+          "match": "exact",
+          "check": {
+            "state": "fail",
+            "reason": "http_404"
+          },
+          "free_status": "assumed_free_by_allowed_provider_not_independently_verified"
+        }
+      ],
+      "failure": "all_candidates_failed"
+    },
+    {
       "index": 96,
       "name": "Nick Jr",
       "group": "Детские",
@@ -739,6 +766,21 @@
       "source_check": {
         "state": "fail",
         "reason": "auth_required_or_denied_http_403"
+      },
+      "reason": "dead",
+      "candidates": [],
+      "failure": "no_matching_candidates"
+    },
+    {
+      "index": 98,
+      "name": "Канал Disney",
+      "group": "Детские",
+      "status": "kept_unreplaced",
+      "need_reason": "dead",
+      "original_url": "https://kinowalk.hopto.org/kanaldisneyonline_live",
+      "source_check": {
+        "state": "fail",
+        "reason": "http_404"
       },
       "reason": "dead",
       "candidates": [],
@@ -883,13 +925,13 @@
   "summary": {
     "total_channels": 115,
     "checked_channels": 115,
-    "working_streams": 70,
-    "broken_streams": 31,
-    "needing_replacement": 45,
+    "working_streams": 68,
+    "broken_streams": 33,
+    "needing_replacement": 47,
     "replacements_succeeded": 11,
-    "replacements_failed": 34,
+    "replacements_failed": 36,
     "replacements_skipped_protected": 0,
     "unchecked_or_undetermined": 0,
-    "duration_seconds": 38.7
+    "duration_seconds": 40.6
   }
 }
