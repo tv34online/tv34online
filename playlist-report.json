@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T18:27:45+00:00",
+  "generated_at": "2026-12-09T11:23:46+00:00",
   "status": "completed_with_warnings",
   "errors": [],
   "warnings": [],
@@ -178,7 +178,7 @@
       "reason": "forbidden_source",
       "candidates": [
         {
-          "url": "https://bl.rutube.ru/livestream/***/index.m3u8?s=KlpEl_dvNhHQWnV9CLeEXA&e=2096715606&scheme=https",
+          "url": "https://bl.rutube.ru/livestream/***/index.m3u8?s=MGBLViEHNMKu3QEkriF9Ew&e=2096802524&scheme=https",
           "name": "Охотник и рыболов",
           "provider": "RUTUBE (VPN)",
           "match": "exact",
@@ -193,7 +193,7 @@
         }
       ],
       "failure": null,
-      "new_url": "https://bl.rutube.ru/livestream/***/index.m3u8?s=KlpEl_dvNhHQWnV9CLeEXA&e=2096715606&scheme=https",
+      "new_url": "https://bl.rutube.ru/livestream/***/index.m3u8?s=MGBLViEHNMKu3QEkriF9Ew&e=2096802524&scheme=https",
       "new_provider": "RUTUBE (VPN)"
     },
     {
@@ -210,7 +210,7 @@
       "reason": "dead",
       "candidates": [
         {
-          "url": "https://bl.rutube.ru/livestream/***/index.m3u8?s=CXYYqYk8m7sG-Hz1pHcDaA&e=2096715608&scheme=https",
+          "url": "https://bl.rutube.ru/livestream/***/index.m3u8?s=nl5Xp_46b_Ufp3WFzhfcFQ&e=2096802528&scheme=https",
           "name": "Загородный International",
           "provider": "RUTUBE (VPN)",
           "match": "exact",
@@ -225,7 +225,7 @@
         }
       ],
       "failure": null,
-      "new_url": "https://bl.rutube.ru/livestream/***/index.m3u8?s=CXYYqYk8m7sG-Hz1pHcDaA&e=2096715608&scheme=https",
+      "new_url": "https://bl.rutube.ru/livestream/***/index.m3u8?s=nl5Xp_46b_Ufp3WFzhfcFQ&e=2096802528&scheme=https",
       "new_provider": "RUTUBE (VPN)"
     },
     {
@@ -446,7 +446,7 @@
       "reason": "dead",
       "candidates": [
         {
-          "url": "https://bl.rutube.ru/livestream/***/index.m3u8?s=DsVO4eXQgpdQsxbe1OzgnQ&e=2096715607&scheme=https",
+          "url": "https://bl.rutube.ru/livestream/***/index.m3u8?s=xSFfXlYcwnSN4p8xzDe8nQ&e=2096802526&scheme=https",
           "name": "National Geographic",
           "provider": "RUTUBE (VPN)",
           "match": "exact",
@@ -807,6 +807,33 @@
       "failure": "no_matching_candidates"
     },
     {
+      "index": 95,
+      "name": "Cartoon Network",
+      "group": "Детские",
+      "status": "kept_unreplaced",
+      "need_reason": "dead",
+      "original_url": "https://bl.rutube.ru/livestream/***/index.m3u8?s=BHK7OEOTbxOq-0BnENcIlQ&e=2091787924&scheme=https",
+      "source_check": {
+        "state": "fail",
+        "reason": "http_404"
+      },
+      "reason": "dead",
+      "candidates": [
+        {
+          "url": "https://bl.rutube.ru/livestream/***/index.m3u8?s=f2ZiQd_Qr7_U9YO7MTfHkg&e=2096802671&scheme=https",
+          "name": "Cartoon Network",
+          "provider": "RUTUBE (VPN)",
+          "match": "exact",
+          "check": {
+            "state": "fail",
+            "reason": "http_404"
+          },
+          "free_status": "assumed_free_by_allowed_provider_not_independently_verified"
+        }
+      ],
+      "failure": "all_candidates_failed"
+    },
+    {
       "index": 96,
       "name": "Nick Jr",
       "group": "Детские",
@@ -990,13 +1017,13 @@
   "summary": {
     "total_channels": 115,
     "checked_channels": 115,
-    "working_streams": 61,
-    "broken_streams": 40,
-    "needing_replacement": 54,
+    "working_streams": 60,
+    "broken_streams": 41,
+    "needing_replacement": 55,
     "replacements_succeeded": 3,
-    "replacements_failed": 51,
+    "replacements_failed": 52,
     "replacements_skipped_protected": 0,
     "unchecked_or_undetermined": 0,
-    "duration_seconds": 63.5
+    "duration_seconds": 64.3
   }
 }
