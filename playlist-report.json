@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T12:46:40+00:00",
+  "generated_at": "2026-12-18T21:59:31+00:00",
   "status": "completed_with_warnings",
   "errors": [],
   "warnings": [],
@@ -8,10 +8,10 @@
     "loaded": true,
     "error": null,
     "candidates": {
-      "total": 2468,
+      "total": 2469,
       "eligible": 458,
       "rejected_forbidden": 110,
-      "rejected_provider": 1900,
+      "rejected_provider": 1901,
       "rejected_paid": 0,
       "rejected_scheme": 0
     }
@@ -121,7 +121,7 @@
       "reason": "forbidden_source",
       "candidates": [
         {
-          "url": "https://bl.rutube.ru/livestream/***/index.m3u8?s=c8urSA8n_IySgCiOdsz_Gg&e=2097580745&scheme=https",
+          "url": "https://bl.rutube.ru/livestream/***/index.m3u8?s=5ky8gVJwy01bLv-2zDzS7A&e=2097623555&scheme=https",
           "name": "Охотник и рыболов",
           "provider": "RUTUBE (VPN)",
           "match": "exact",
@@ -136,7 +136,7 @@
         }
       ],
       "failure": null,
-      "new_url": "https://bl.rutube.ru/livestream/***/index.m3u8?s=c8urSA8n_IySgCiOdsz_Gg&e=2097580745&scheme=https",
+      "new_url": "https://bl.rutube.ru/livestream/***/index.m3u8?s=5ky8gVJwy01bLv-2zDzS7A&e=2097623555&scheme=https",
       "new_provider": "RUTUBE (VPN)"
     },
     {
@@ -153,7 +153,7 @@
       "reason": "dead",
       "candidates": [
         {
-          "url": "https://bl.rutube.ru/livestream/***/index.m3u8?s=1TGYYwAmAYBMBcRWb9Kz-Q&e=2097580748&scheme=https",
+          "url": "https://bl.rutube.ru/livestream/***/index.m3u8?s=rw9zunJ7GXnXc8tshTXPBQ&e=2097623558&scheme=https",
           "name": "Загородный International",
           "provider": "RUTUBE (VPN)",
           "match": "exact",
@@ -168,7 +168,7 @@
         }
       ],
       "failure": null,
-      "new_url": "https://bl.rutube.ru/livestream/***/index.m3u8?s=1TGYYwAmAYBMBcRWb9Kz-Q&e=2097580748&scheme=https",
+      "new_url": "https://bl.rutube.ru/livestream/***/index.m3u8?s=rw9zunJ7GXnXc8tshTXPBQ&e=2097623558&scheme=https",
       "new_provider": "RUTUBE (VPN)"
     },
     {
@@ -784,6 +784,6 @@
     "replacements_failed": 44,
     "replacements_skipped_protected": 0,
     "unchecked_or_undetermined": 0,
-    "duration_seconds": 35.6
+    "duration_seconds": 39.9
   }
 }
