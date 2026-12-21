@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T21:37:20+00:00",
+  "generated_at": "2026-12-21T05:41:26+00:00",
   "status": "completed_with_warnings",
   "errors": [],
   "warnings": [],
@@ -784,6 +784,6 @@
     "replacements_failed": 44,
     "replacements_skipped_protected": 0,
     "unchecked_or_undetermined": 0,
-    "duration_seconds": 36.2
+    "duration_seconds": 37.4
   }
 }
