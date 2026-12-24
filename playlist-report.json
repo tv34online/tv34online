@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T13:54:19+00:00",
+  "generated_at": "2026-12-24T22:55:53+00:00",
   "status": "completed_with_warnings",
   "errors": [],
   "warnings": [],
@@ -8,10 +8,10 @@
     "loaded": true,
     "error": null,
     "candidates": {
-      "total": 2677,
-      "eligible": 527,
+      "total": 2709,
+      "eligible": 530,
       "rejected_forbidden": 110,
-      "rejected_provider": 2040,
+      "rejected_provider": 2069,
       "rejected_paid": 0,
       "rejected_scheme": 0
     }
@@ -63,38 +63,6 @@
       "failure": "no_matching_candidates"
     },
     {
-      "index": 30,
-      "name": "Шансон ТВ",
-      "group": "Музыкальные",
-      "status": "replaced",
-      "need_reason": "dead",
-      "original_url": "https://hls-shansontv.cdnvideo.ru/shansontv/shansontv.sdp/playlist.m3u8",
-      "source_check": {
-        "state": "fail",
-        "reason": "auth_required_or_denied_http_403"
-      },
-      "reason": "dead",
-      "candidates": [
-        {
-          "url": "https://flussonic.mkpnet.ru/tv-181e3f7698288892/video.m3u8",
-          "name": "Шансон ТВ",
-          "provider": "Оргтехсервис",
-          "match": "exact",
-          "check": {
-            "state": "ok",
-            "reason": "hls",
-            "detail": {
-              "segments": 4
-            }
-          },
-          "free_status": "assumed_free_by_allowed_provider_not_independently_verified"
-        }
-      ],
-      "failure": null,
-      "new_url": "https://flussonic.mkpnet.ru/tv-181e3f7698288892/video.m3u8",
-      "new_provider": "Оргтехсервис"
-    },
-    {
       "index": 31,
       "name": "Дикая Охота",
       "group": "Познавательные",
@@ -138,7 +106,7 @@
       "reason": "forbidden_source",
       "candidates": [
         {
-          "url": "https://bl.rutube.ru/livestream/***/index.m3u8?s=EQDGwln6XMntRX8xx2xrBg&e=2098098648&scheme=https",
+          "url": "https://bl.rutube.ru/livestream/***/index.m3u8?s=svF7fltnImLqyDH4OmfOyw&e=2098140927&scheme=https",
           "name": "Охотник и рыболов",
           "provider": "RUTUBE (VPN)",
           "match": "exact",
@@ -153,7 +121,7 @@
         }
       ],
       "failure": null,
-      "new_url": "https://bl.rutube.ru/livestream/***/index.m3u8?s=EQDGwln6XMntRX8xx2xrBg&e=2098098648&scheme=https",
+      "new_url": "https://bl.rutube.ru/livestream/***/index.m3u8?s=svF7fltnImLqyDH4OmfOyw&e=2098140927&scheme=https",
       "new_provider": "RUTUBE (VPN)"
     },
     {
@@ -170,7 +138,7 @@
       "reason": "dead",
       "candidates": [
         {
-          "url": "https://bl.rutube.ru/livestream/***/index.m3u8?s=ML6vuhSoY0Ery59hSPEwUQ&e=2098098664&scheme=https",
+          "url": "https://bl.rutube.ru/livestream/***/index.m3u8?s=cKuMt2peDhOgnzu_PJn0tw&e=2098140935&scheme=https",
           "name": "Загородный International",
           "provider": "RUTUBE (VPN)",
           "match": "exact",
@@ -185,7 +153,7 @@
         }
       ],
       "failure": null,
-      "new_url": "https://bl.rutube.ru/livestream/***/index.m3u8?s=ML6vuhSoY0Ery59hSPEwUQ&e=2098098664&scheme=https",
+      "new_url": "https://bl.rutube.ru/livestream/***/index.m3u8?s=cKuMt2peDhOgnzu_PJn0tw&e=2098140935&scheme=https",
       "new_provider": "RUTUBE (VPN)"
     },
     {
@@ -386,7 +354,7 @@
       "reason": "dead",
       "candidates": [
         {
-          "url": "https://bl.rutube.ru/livestream/***/index.m3u8?s=FuNswxDeZOmynfpWqtK36Q&e=2098098651&scheme=https",
+          "url": "https://bl.rutube.ru/livestream/***/index.m3u8?s=-6v5PLBvA1atfsOmo7k0bg&e=2098140928&scheme=https",
           "name": "Animal Planet",
           "provider": "RUTUBE (VPN)",
           "match": "exact",
@@ -428,7 +396,7 @@
       "reason": "dead",
       "candidates": [
         {
-          "url": "https://bl.rutube.ru/livestream/***/index.m3u8?s=oU7CDo2oOJh1VhCEjAMQrQ&e=2098098661&scheme=https",
+          "url": "https://bl.rutube.ru/livestream/***/index.m3u8?s=12mbyNRnKMC4KqLElBUH6Q&e=2098140932&scheme=https",
           "name": "National Geographic",
           "provider": "RUTUBE (VPN)",
           "match": "exact",
@@ -842,7 +810,7 @@
       "reason": "dead",
       "candidates": [
         {
-          "url": "https://bl.rutube.ru/livestream/***/index.m3u8?s=qhOVSzPvvwZ1pOF7Ggrbrw&e=2098098942&scheme=https",
+          "url": "https://bl.rutube.ru/livestream/***/index.m3u8?s=BTS1uATxiKaiQDjmWWwwwA&e=2098141085&scheme=https",
           "name": "Cartoon Network",
           "provider": "RUTUBE (VPN)",
           "match": "exact",
@@ -1009,13 +977,13 @@
   "summary": {
     "total_channels": 115,
     "checked_channels": 115,
-    "working_streams": 64,
-    "broken_streams": 37,
-    "needing_replacement": 51,
-    "replacements_succeeded": 11,
+    "working_streams": 65,
+    "broken_streams": 36,
+    "needing_replacement": 50,
+    "replacements_succeeded": 10,
     "replacements_failed": 40,
     "replacements_skipped_protected": 0,
     "unchecked_or_undetermined": 0,
-    "duration_seconds": 37.1
+    "duration_seconds": 38.0
   }
 }
