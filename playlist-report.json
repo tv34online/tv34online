@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T22:55:53+00:00",
+  "generated_at": "2026-12-25T06:00:27+00:00",
   "status": "completed_with_warnings",
   "errors": [],
   "warnings": [],
@@ -61,6 +61,38 @@
       "reason": "forbidden_source",
       "candidates": [],
       "failure": "no_matching_candidates"
+    },
+    {
+      "index": 30,
+      "name": "Шансон ТВ",
+      "group": "Музыкальные",
+      "status": "replaced",
+      "need_reason": "dead",
+      "original_url": "https://hls-shansontv.cdnvideo.ru/shansontv/shansontv.sdp/playlist.m3u8",
+      "source_check": {
+        "state": "fail",
+        "reason": "auth_required_or_denied_http_403"
+      },
+      "reason": "dead",
+      "candidates": [
+        {
+          "url": "https://flussonic.mkpnet.ru/tv-181e3f7698288892/video.m3u8",
+          "name": "Шансон ТВ",
+          "provider": "Оргтехсервис",
+          "match": "exact",
+          "check": {
+            "state": "ok",
+            "reason": "hls",
+            "detail": {
+              "segments": 4
+            }
+          },
+          "free_status": "assumed_free_by_allowed_provider_not_independently_verified"
+        }
+      ],
+      "failure": null,
+      "new_url": "https://flussonic.mkpnet.ru/tv-181e3f7698288892/video.m3u8",
+      "new_provider": "Оргтехсервис"
     },
     {
       "index": 31,
@@ -673,6 +705,21 @@
       "new_provider": "Оргтехсервис"
     },
     {
+      "index": 70,
+      "name": "Радио Радонеж",
+      "group": "Радио",
+      "status": "kept_unreplaced",
+      "need_reason": "dead",
+      "original_url": "https://icecast-radonezh.cdnvideo.ru/rad128",
+      "source_check": {
+        "state": "fail",
+        "reason": "http_404"
+      },
+      "reason": "dead",
+      "candidates": [],
+      "failure": "no_matching_candidates"
+    },
+    {
       "index": 72,
       "name": "Детское радио",
       "group": "Радио",
@@ -701,6 +748,38 @@
       "reason": "dead",
       "candidates": [],
       "failure": "no_matching_candidates"
+    },
+    {
+      "index": 89,
+      "name": "Солнце",
+      "group": "Детские",
+      "status": "replaced",
+      "need_reason": "dead",
+      "original_url": "https://zabava-htlive.cdn.ngenix.net/hls/CH_DISNEY/variant.m3u8",
+      "source_check": {
+        "state": "fail",
+        "reason": "timeout"
+      },
+      "reason": "dead",
+      "candidates": [
+        {
+          "url": "http://zabava-htlive.cdn.ngenix.net/hls/CH_DISNEY/variant.m3u8",
+          "name": "СОЛНЦЕ",
+          "provider": "WINK",
+          "match": "exact",
+          "check": {
+            "state": "ok",
+            "reason": "hls",
+            "detail": {
+              "segments": 4
+            }
+          },
+          "free_status": "assumed_free_by_allowed_provider_not_independently_verified"
+        }
+      ],
+      "failure": null,
+      "new_url": "http://zabava-htlive.cdn.ngenix.net/hls/CH_DISNEY/variant.m3u8",
+      "new_provider": "WINK"
     },
     {
       "index": 91,
@@ -977,13 +1056,13 @@
   "summary": {
     "total_channels": 115,
     "checked_channels": 115,
-    "working_streams": 65,
-    "broken_streams": 36,
-    "needing_replacement": 50,
-    "replacements_succeeded": 10,
-    "replacements_failed": 40,
+    "working_streams": 62,
+    "broken_streams": 39,
+    "needing_replacement": 53,
+    "replacements_succeeded": 12,
+    "replacements_failed": 41,
     "replacements_skipped_protected": 0,
     "unchecked_or_undetermined": 0,
-    "duration_seconds": 38.0
+    "duration_seconds": 49.4
   }
 }
