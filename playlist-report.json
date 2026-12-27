@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T21:50:22+00:00",
+  "generated_at": "2026-12-27T05:46:29+00:00",
   "status": "completed_with_warnings",
   "errors": [],
   "warnings": [],
@@ -17,213 +17,6 @@
     }
   },
   "channels": [
-    {
-      "index": 7,
-      "name": "Детский канал Карусель",
-      "group": "Общественные",
-      "status": "kept_unreplaced",
-      "need_reason": "dead",
-      "original_url": "https://rt-sth-vgrad-htlive.cdn.ngenix.net/hls/CH_R01_KARUSEL_VLGOB/variant.m3u8",
-      "source_check": {
-        "state": "fail",
-        "reason": "timeout"
-      },
-      "reason": "dead",
-      "candidates": [],
-      "failure": "no_matching_candidates"
-    },
-    {
-      "index": 14,
-      "name": "ТВ3",
-      "group": "Общественные",
-      "status": "replaced",
-      "need_reason": "dead",
-      "original_url": "https://rt-sth-vgrad-htlive.cdn.ngenix.net/hls/CH_R01_TV3_VLGOB/variant.m3u8",
-      "source_check": {
-        "state": "fail",
-        "reason": "timeout"
-      },
-      "reason": "dead",
-      "candidates": [
-        {
-          "url": "http://zabava-htlive.cdn.ngenix.net/hls/CH_TV3/variant.m3u8",
-          "name": "ТВ3",
-          "provider": "WINK",
-          "match": "exact",
-          "check": {
-            "state": "ok",
-            "reason": "hls",
-            "detail": {
-              "segments": 4
-            }
-          },
-          "free_status": "assumed_free_by_allowed_provider_not_independently_verified"
-        }
-      ],
-      "failure": null,
-      "new_url": "http://zabava-htlive.cdn.ngenix.net/hls/CH_TV3/variant.m3u8",
-      "new_provider": "WINK"
-    },
-    {
-      "index": 17,
-      "name": "МИР",
-      "group": "Общественные",
-      "status": "replaced",
-      "need_reason": "dead",
-      "original_url": "https://rt-sth-vgrad-htlive.cdn.ngenix.net/hls/CH_R02_MIR_VLGOB/variant.m3u8",
-      "source_check": {
-        "state": "fail",
-        "reason": "timeout"
-      },
-      "reason": "dead",
-      "candidates": [
-        {
-          "url": "http://zabava-htlive.cdn.ngenix.net/hls/CH_MIR/variant.m3u8",
-          "name": "Мир",
-          "provider": "WINK",
-          "match": "exact",
-          "check": {
-            "state": "ok",
-            "reason": "hls",
-            "detail": {
-              "segments": 4
-            }
-          },
-          "free_status": "assumed_free_by_allowed_provider_not_independently_verified"
-        }
-      ],
-      "failure": null,
-      "new_url": "http://zabava-htlive.cdn.ngenix.net/hls/CH_MIR/variant.m3u8",
-      "new_provider": "WINK"
-    },
-    {
-      "index": 18,
-      "name": "ТНТ",
-      "group": "Общественные",
-      "status": "replaced",
-      "need_reason": "dead",
-      "original_url": "https://rt-sth-vgrad-htlive.cdn.ngenix.net/hls/CH_R01_TNT_VLGOB/variant.m3u8",
-      "source_check": {
-        "state": "fail",
-        "reason": "timeout"
-      },
-      "reason": "dead",
-      "candidates": [
-        {
-          "url": "http://zabava-htlive.cdn.ngenix.net/hls/CH_TNT/variant.m3u8",
-          "name": "ТНТ",
-          "provider": "WINK",
-          "match": "exact",
-          "check": {
-            "state": "ok",
-            "reason": "hls",
-            "detail": {
-              "segments": 4
-            }
-          },
-          "free_status": "assumed_free_by_allowed_provider_not_independently_verified"
-        }
-      ],
-      "failure": null,
-      "new_url": "http://zabava-htlive.cdn.ngenix.net/hls/CH_TNT/variant.m3u8",
-      "new_provider": "WINK"
-    },
-    {
-      "index": 19,
-      "name": "МУЗ ТВ",
-      "group": "Общественные",
-      "status": "replaced",
-      "need_reason": "dead",
-      "original_url": "https://rt-sth-vgrad-htlive.cdn.ngenix.net/hls/CH_R06_MUZTV_VLGOB/variant.m3u8",
-      "source_check": {
-        "state": "fail",
-        "reason": "timeout"
-      },
-      "reason": "dead",
-      "candidates": [
-        {
-          "url": "http://zabava-htlive.cdn.ngenix.net/hls/CH_MUZTV/variant.m3u8",
-          "name": "Муз ТВ",
-          "provider": "WINK",
-          "match": "exact",
-          "check": {
-            "state": "ok",
-            "reason": "hls",
-            "detail": {
-              "segments": 4
-            }
-          },
-          "free_status": "assumed_free_by_allowed_provider_not_independently_verified"
-        }
-      ],
-      "failure": null,
-      "new_url": "http://zabava-htlive.cdn.ngenix.net/hls/CH_MUZTV/variant.m3u8",
-      "new_provider": "WINK"
-    },
-    {
-      "index": 21,
-      "name": "МТВ Волгоград",
-      "group": "Общественные",
-      "status": "replaced",
-      "need_reason": "dead",
-      "original_url": "https://rt-sth-vgrad-htlive.cdn.ngenix.net/hls/CH_R01_MTV/variant.m3u8",
-      "source_check": {
-        "state": "fail",
-        "reason": "timeout"
-      },
-      "reason": "dead",
-      "candidates": [
-        {
-          "url": "https://bl.rutube.ru/livestream/***/index.m3u8?s=ETQz2SneZBWW-YS7pGLUug&e=2098315112&scheme=https",
-          "name": "МТВ Волгоград",
-          "provider": "RUTUBE (VPN)",
-          "match": "exact",
-          "check": {
-            "state": "ok",
-            "reason": "hls",
-            "detail": {
-              "segments": 12
-            }
-          },
-          "free_status": "assumed_free_by_allowed_provider_not_independently_verified"
-        }
-      ],
-      "failure": null,
-      "new_url": "https://bl.rutube.ru/livestream/***/index.m3u8?s=ETQz2SneZBWW-YS7pGLUug&e=2098315112&scheme=https",
-      "new_provider": "RUTUBE (VPN)"
-    },
-    {
-      "index": 22,
-      "name": "Волгоград 24",
-      "group": "Общественные",
-      "status": "replaced",
-      "need_reason": "dead",
-      "original_url": "https://rt-sth-vgrad-htlive.cdn.ngenix.net/hls/CH_R01_VOLGOGRAD24/variant.m3u8",
-      "source_check": {
-        "state": "fail",
-        "reason": "timeout"
-      },
-      "reason": "dead",
-      "candidates": [
-        {
-          "url": "https://rt-sth-vgrad-htlive.cdn.ngenix.net/hls/***/variant.m3u8",
-          "name": "Волгоград-24 HD",
-          "provider": "WINK",
-          "match": "exact",
-          "check": {
-            "state": "ok",
-            "reason": "hls",
-            "detail": {
-              "segments": 4
-            }
-          },
-          "free_status": "assumed_free_by_allowed_provider_not_independently_verified"
-        }
-      ],
-      "failure": null,
-      "new_url": "https://rt-sth-vgrad-htlive.cdn.ngenix.net/hls/***/variant.m3u8",
-      "new_provider": "WINK"
-    },
     {
       "index": 27,
       "name": "Музыка первого",
@@ -268,6 +61,38 @@
       "reason": "forbidden_source",
       "candidates": [],
       "failure": "no_matching_candidates"
+    },
+    {
+      "index": 30,
+      "name": "Шансон ТВ",
+      "group": "Музыкальные",
+      "status": "replaced",
+      "need_reason": "dead",
+      "original_url": "https://hls-shansontv.cdnvideo.ru/shansontv/shansontv.sdp/playlist.m3u8",
+      "source_check": {
+        "state": "fail",
+        "reason": "auth_required_or_denied_http_403"
+      },
+      "reason": "dead",
+      "candidates": [
+        {
+          "url": "https://flussonic.mkpnet.ru/tv-181e3f7698288892/video.m3u8",
+          "name": "Шансон ТВ",
+          "provider": "Оргтехсервис",
+          "match": "exact",
+          "check": {
+            "state": "ok",
+            "reason": "hls",
+            "detail": {
+              "segments": 4
+            }
+          },
+          "free_status": "assumed_free_by_allowed_provider_not_independently_verified"
+        }
+      ],
+      "failure": null,
+      "new_url": "https://flussonic.mkpnet.ru/tv-181e3f7698288892/video.m3u8",
+      "new_provider": "Оргтехсервис"
     },
     {
       "index": 31,
@@ -910,38 +735,6 @@
       "failure": "no_matching_candidates"
     },
     {
-      "index": 88,
-      "name": "Карусель",
-      "group": "Детские",
-      "status": "replaced",
-      "need_reason": "dead",
-      "original_url": "https://rt-sth-vgrad-htlive.cdn.ngenix.net/hls/CH_R01_KARUSEL_VLGOB/variant.m3u8",
-      "source_check": {
-        "state": "fail",
-        "reason": "timeout"
-      },
-      "reason": "dead",
-      "candidates": [
-        {
-          "url": "http://zabava-htlive.cdn.ngenix.net/hls/CH_KARUSEL/variant.m3u8",
-          "name": "Карусель",
-          "provider": "WINK",
-          "match": "exact",
-          "check": {
-            "state": "ok",
-            "reason": "hls",
-            "detail": {
-              "segments": 4
-            }
-          },
-          "free_status": "assumed_free_by_allowed_provider_not_independently_verified"
-        }
-      ],
-      "failure": null,
-      "new_url": "http://zabava-htlive.cdn.ngenix.net/hls/CH_KARUSEL/variant.m3u8",
-      "new_provider": "WINK"
-    },
-    {
       "index": 91,
       "name": "TiJi",
       "group": "Детские",
@@ -1216,13 +1009,13 @@
   "summary": {
     "total_channels": 115,
     "checked_channels": 115,
-    "working_streams": 57,
-    "broken_streams": 44,
-    "needing_replacement": 58,
-    "replacements_succeeded": 17,
-    "replacements_failed": 41,
+    "working_streams": 64,
+    "broken_streams": 37,
+    "needing_replacement": 51,
+    "replacements_succeeded": 11,
+    "replacements_failed": 40,
     "replacements_skipped_protected": 0,
     "unchecked_or_undetermined": 0,
-    "duration_seconds": 51.0
+    "duration_seconds": 44.9
   }
 }
