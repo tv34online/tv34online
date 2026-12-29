@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T22:28:46+00:00",
+  "generated_at": "2026-12-29T07:08:29+00:00",
   "status": "completed_with_warnings",
   "errors": [],
   "warnings": [],
@@ -760,21 +760,6 @@
       "failure": "no_matching_candidates"
     },
     {
-      "index": 98,
-      "name": "Канал Disney",
-      "group": "Детские",
-      "status": "kept_unreplaced",
-      "need_reason": "dead",
-      "original_url": "https://kinowalk.hopto.org/kanaldisneyonline_live",
-      "source_check": {
-        "state": "fail",
-        "reason": "timeout"
-      },
-      "reason": "dead",
-      "candidates": [],
-      "failure": "no_matching_candidates"
-    },
-    {
       "index": 99,
       "name": "Cartoon Classics",
       "group": "Детские",
@@ -913,13 +898,13 @@
   "summary": {
     "total_channels": 115,
     "checked_channels": 115,
-    "working_streams": 68,
-    "broken_streams": 33,
-    "needing_replacement": 47,
+    "working_streams": 69,
+    "broken_streams": 32,
+    "needing_replacement": 46,
     "replacements_succeeded": 11,
-    "replacements_failed": 36,
+    "replacements_failed": 35,
     "replacements_skipped_protected": 0,
     "unchecked_or_undetermined": 0,
-    "duration_seconds": 45.0
+    "duration_seconds": 49.6
   }
 }
