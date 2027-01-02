@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T19:52:41+00:00",
+  "generated_at": "2027-01-02T06:17:20+00:00",
   "status": "completed_with_warnings",
   "errors": [],
   "warnings": [],
@@ -138,7 +138,7 @@
       "reason": "forbidden_source",
       "candidates": [
         {
-          "url": "https://bl.rutube.ru/livestream/***/index.m3u8?s=FezSh8bvm788fkulQPJO3Q&e=2098797205&scheme=https",
+          "url": "https://bl.rutube.ru/livestream/***/index.m3u8?s=iYLfYU-ur6bJL1GjLhhz8g&e=2098833089&scheme=https",
           "name": "Охотник и рыболов",
           "provider": "RUTUBE (VPN)",
           "match": "exact",
@@ -153,7 +153,7 @@
         }
       ],
       "failure": null,
-      "new_url": "https://bl.rutube.ru/livestream/***/index.m3u8?s=FezSh8bvm788fkulQPJO3Q&e=2098797205&scheme=https",
+      "new_url": "https://bl.rutube.ru/livestream/***/index.m3u8?s=iYLfYU-ur6bJL1GjLhhz8g&e=2098833089&scheme=https",
       "new_provider": "RUTUBE (VPN)"
     },
     {
@@ -170,7 +170,7 @@
       "reason": "dead",
       "candidates": [
         {
-          "url": "https://bl.rutube.ru/livestream/***/index.m3u8?s=tpl7xSDOPCqdbXc3C59D8g&e=2098797209&scheme=https",
+          "url": "https://bl.rutube.ru/livestream/***/index.m3u8?s=WeYS2BnMJKrW2Q4xai0JdQ&e=2098833093&scheme=https",
           "name": "Загородный International",
           "provider": "RUTUBE (VPN)",
           "match": "exact",
@@ -185,7 +185,7 @@
         }
       ],
       "failure": null,
-      "new_url": "https://bl.rutube.ru/livestream/***/index.m3u8?s=tpl7xSDOPCqdbXc3C59D8g&e=2098797209&scheme=https",
+      "new_url": "https://bl.rutube.ru/livestream/***/index.m3u8?s=WeYS2BnMJKrW2Q4xai0JdQ&e=2098833093&scheme=https",
       "new_provider": "RUTUBE (VPN)"
     },
     {
@@ -905,6 +905,6 @@
     "replacements_failed": 35,
     "replacements_skipped_protected": 0,
     "unchecked_or_undetermined": 0,
-    "duration_seconds": 47.0
+    "duration_seconds": 45.1
   }
 }
